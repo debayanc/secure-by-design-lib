@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+env/
+venv/
+*.egg-info/
+build/
+dist/
+
+# AWS CDK
+cdk.out/
+.cdk.staging/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
